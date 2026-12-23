@@ -1,0 +1,16 @@
+trigger:
+  branches:
+    include:
+      - feature/infra-pipeline
+
+pool:
+  name: Default
+
+steps:
+  - checkout: self
+
+  - script: |
+      echo "Infrastructure CI Pipeline Started"
+      echo "Repository checkout successful"
+      echo "Branch: $(Build.SourceBranchName)"
+    displayName: "Step 1 - Checkout and Pipeline Test"
