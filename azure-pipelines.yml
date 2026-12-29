@@ -18,4 +18,10 @@ steps:
       echo "Checking Terraform Installation"
       terraform version
     displayName: "step 2 - check tf version"
+  - script: 
+      echo "starting terraform format"
+      terraform fmt -check -recursive
+      echo "Terraform format check completed"
+    displayName: "step 3 - terrfafor format check"
+    
     
