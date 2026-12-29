@@ -14,3 +14,8 @@ steps:
       echo "Repository checkout successful"
       echo "Branch: $(Build.SourceBranchName)"
     displayName: "Step 1 - Checkout and Pipeline Test"
+  - script: 
+      echo "Checking Terraform Installation"
+      terraform version
+    displayName: "step 2 - check tf version"
+    
