@@ -23,5 +23,11 @@ steps:
       terraform fmt -check -recursive
       echo "Terraform format check completed"
     displayName: "step 3 - terrfafor format check"
+  - script: |
+      echo "Starting Terraform Validation"
+      terraform init -backend=false
+      terraform validate
+      echo "Terraform Validation Completed Successfully"
+    displayName: "Step 4 - Terraform Validate"
     
     
